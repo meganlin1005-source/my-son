@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>母子二人組｜Megan慈允~美絹的 AI LINE 貼圖創作</title>
+<meta name="description" content="Megan慈允~美絹的 AI LINE 貼圖創作心得與作品，母子二人組的日常足跡。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff4de;--paper:#fffaf1;--ink:#4a2c2f;--sub:#6b4a4d;--deep:#8a3a4c;--on-deep:#fff;--accent:#ffced8;--accent2:#ffdddd;--peach:#ffe8c4;--line:#f0b4c1;
+--head:"Huninn","jf-openhuninn","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;--body:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC",sans-serif}
+@media(prefers-color-scheme:dark){:root{--bg:#2b1d20;--paper:#3a2a2e;--ink:#fff1ea;--sub:#e6cfd0;--deep:#ffced8;--on-deep:#3a1f26;--accent:#5a3a42;--accent2:#4a3338;--peach:#ffe8c4;--line:#6b4a52}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-bottom:84px}
+body{margin:0;background:linear-gradient(180deg,var(--accent2) 0,var(--bg) 640px) var(--bg);color:var(--ink);font:20px/1.9 var(--body);padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:var(--head);line-height:1.4;margin:0 0 .5em}
+h1{font-size:clamp(44px,13vw,84px)}h2{font-size:clamp(30px,7vw,42px)}h3{font-size:24px}
+section{max-width:760px;margin:0 auto;padding:56px 20px}
+.big{font-family:var(--head);font-size:clamp(30px,8vw,48px);line-height:1.5;color:var(--deep)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:28px;background:var(--deep);color:var(--on-deep);font:700 20px var(--body);text-decoration:none;border:2px solid var(--accent);cursor:pointer}
+.btn:focus-visible,.nav a:focus-visible,.cell:focus-visible{outline:4px solid var(--deep);outline-offset:3px}
+.page{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:28px 22px;box-shadow:0 2px 0 var(--line)}
+.tape{display:block;width:120px;height:28px;margin:-44px auto 16px;background:var(--accent);transform:rotate(-2deg)}
+.photos{display:grid;gap:36px;margin:8px 0 32px}
+figure.polaroid{margin:0;background:#fff;color:#1f2933;padding:12px 12px 6px;box-shadow:0 3px 10px rgba(0,0,0,.25);transform:rotate(-2deg)}
+figure.polaroid:nth-child(even){transform:rotate(2deg)}
+figure.polaroid img{display:block;width:100%;height:auto}
+figcaption{font-size:20px;text-align:center;padding:8px 0}
+.say p{margin:0 0 .9em;padding-left:16px;border-left:6px solid var(--accent)}
+.stages{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 6px;align-items:center}
+.stages li{background:var(--peach);color:#4a2c2f;border:2px solid var(--line);font-family:var(--head);font-size:22px;padding:6px 16px;border-radius:6px;transform:rotate(-1.5deg)}
+.stages li:nth-child(even){transform:rotate(1.5deg);background:var(--accent);color:#4a2c2f}
+.stages li:not(:last-child)::after{content:"→";margin-left:10px}
+.feature{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.feature .cell{width:200px;height:200px;flex:none}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:560px){.grid{grid-template-columns:repeat(4,1fr)}}
+.cell{aspect-ratio:1;width:100%;border:2px solid var(--line);border-radius:10px;background-color:#fff;background-repeat:no-repeat;cursor:pointer;padding:0}
+dialog{border:0;border-radius:12px;padding:20px;max-width:92vw;text-align:center;background:var(--paper);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+dialog .cell{width:min(80vw,360px);margin:0 auto 16px;display:block;cursor:default}
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:5;display:grid;grid-template-columns:repeat(5,1fr);background:var(--accent);padding-bottom:env(safe-area-inset-bottom);border-top:3px solid var(--deep)}
+.nav a{min-height:64px;display:flex;align-items:center;justify-content:center;color:var(--ink);text-decoration:none;font:700 18px var(--body)}
+.nav a[aria-current=true]{background:var(--deep);color:var(--on-deep)}
+.foot{text-align:center;color:var(--sub);font-size:18px}
+.cover{text-align:center;min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.cover .cell{width:160px;height:160px;margin:0 0 20px;pointer-events:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media(prefers-reduced-motion:no-preference){.cover .cell{animation:sway 4s ease-in-out infinite}@keyframes sway{50%{transform:rotate(4deg)}}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav class="nav" id="nav" aria-label="章節選單"></nav>
+<dialog id="dlg" aria-label="貼圖大圖"><div class="cell" id="dcell" role="img"></div><button class="btn" id="dclose">關閉</button></dialog>
+<script>
+const DATA={
+title:"母子二人組",sub:"AI LINE 貼圖創作心得與作品",author:"Megan慈允~美絹",
+intro:"喜歡不斷地學習新知識及認識新朋友",quote:"也能有屬於自己的貼圖。",
+nav:[["cover","封面"],["us","我們"],["how","歷程"],["works","作品"],["story","故事"]],
+photos:[["257736.JPG","戴著紅色條紋毛帽與紅色口罩的小朋友比出 YA 手勢"],["20160402_171427.jpg","在海邊欄杆旁手拿手機微笑的女士"]],
+why:["特別的可愛熊。","全家出遊時，遇到的小榷幸，有回憶與紀念價值。","可以鼓舞朋友或家人。","即使的給予按讚及回應和認同。"],
+stages:"好奇 尋找 觀察 思考 操作 學習 互動 挫折感 確定 成就感".split(" "),
+how:["靜態熊熊。自己也能製作貼圖吔!","一遍又一遍的重複生成，網路不順及AI生成過程出現亂象。","額度不足換另一組帳號使用。"],
+sun:["可愛熊曬太陽。","鼓勵怕曬太陽的人們要多補充自然的維生素D。"],
+learn:["學到用AI生成貼圖，而製作成Line 貼圖。","AI創造很多不可能，也不能太依賴AI。"],
+story:["朋友問我如何購買。"],
+sets:{bear:{file:"255783.jpg",name:"安Megan 貼圖",cx:[125,335,535,740],cy:[830,1030,1235,1440],
+ labels:["多曬太陽","多喝水","記得給植物喝水喔!","多運動","想你哦!","愛你哦!","隔空乾杯","小心開車","生日快樂","平安吉祥","我們一起加油","等等我喔!","無限感恩~","祝福你~","生日快樂","愛泥"]},
+ girl:{file:"254261.jpg",name:"暖暖小晴全螢幕動態貼圖",cx:[125,335,535,740],cy:[1235,1440],
+ labels:["愛你","恭喜","謝謝","加油","太棒了","有你真好","平安喜樂","新年快樂"]}}
+};
+const W=869,H=1883,S=200;
+const P=a=>a.map(t=>`<p>${t}</p>`).join("");
+function cell(set,i,tag="button"){const s=DATA.sets[set],c=s.cx[i%4],r=s.cy[Math.floor(i/4)];
+ const x=(c-S/2)/(W-S)*100,y=(r-S/2)/(H-S)*100;
+ return `<${tag} class="cell" type="button" data-set="${set}" data-i="${i}" aria-label="${s.labels[i]}（點一下看大圖）" style="background-image:url(assets/${s.file});background-size:${W/S*100}% auto;background-position:${x}% ${y}%"></${tag}>`}
+function grid(set){return `<div class="grid">${DATA.sets[set].labels.map((_,i)=>cell(set,i)).join("")}</div>`}
+const next=(id,t)=>`<p><a class="btn" href="#${id}">${t}</a></p>`;
+document.getElementById("app").innerHTML=`
+<section id="cover" class="cover"><div class="cell" style="background-image:url(assets/${DATA.sets.bear.file});background-size:${W/S*100}% auto;background-position:${(125-100)/(W-S)*100}% ${(830-100)/(H-S)*100}%" role="img" aria-label="多曬太陽的小熊貼圖"></div>
+<h1>${DATA.title}</h1><p>${DATA.sub}</p><p class="big">${DATA.quote}</p><p>${DATA.author}</p><p>${DATA.intro}</p>${next("us","翻開相簿")}<p class="foot">往下滑，一頁一頁看</p></section>
+<section id="us"><div class="page"><span class="tape"></span><h2>${DATA.title}</h2>
+<div class="photos">${DATA.photos.map(p=>`<figure class="polaroid"><img src="assets/${p[0]}" alt="${p[1]}"><figcaption>母子二人組（照片）</figcaption></figure>`).join("")}</div>
+<h3>為母子的日常留下足跡。</h3><h2>為什麼做這組貼圖</h2><div class="say">${P(DATA.why)}</div></div>${next("how","下一頁")}</section>
+<section id="how"><div class="page"><span class="tape"></span><h2>從一個想法到一組會動的貼圖</h2>
+<ol class="stages" aria-label="創作歷程">${DATA.stages.map(s=>`<li>${s}</li>`).join("")}</ol><br><div class="say">${P(DATA.how)}</div></div>${next("works","下一頁")}</section>
+<section id="works"><div class="page"><span class="tape"></span><h2>我的貼圖</h2>
+<div class="feature">${cell("bear",0)}<div class="say">${P(DATA.sun)}</div></div></div><br>
+<div class="page"><h3>${DATA.sets.bear.name}</h3>${grid("bear")}</div><br>
+<div class="page"><h3>${DATA.sets.girl.name}</h3>${grid("girl")}</div>${next("story","下一頁")}</section>
+<section id="story"><div class="page"><span class="tape"></span><h2>從不熟悉到完成作品，我學會了什麼？時間用在哪裡？成就，就在哪裡。</h2><div class="say">${P(DATA.learn)}</div></div><br>
+<div class="page"><h2>當貼圖走進生活，發生了什麼故事？自己很感動，可以分享自己做的貼圖。</h2><div class="say">${P(DATA.story)}</div></div>
+<p class="big" style="text-align:center;margin-top:40px">${DATA.quote}</p><p class="foot">${DATA.author}</p>${next("cover","回到封面")}</section>`;
+const nav=document.getElementById("nav");
+nav.innerHTML=DATA.nav.map(n=>`<a href="#${n[0]}">${n[1]}</a>`).join("");
+const links=[...nav.children];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.removeAttribute("aria-current"));const l=links.find(l=>l.hash==="#"+e.target.id);l&&l.setAttribute("aria-current","true")}}),{rootMargin:"-40% 0px -50% 0px"});
+DATA.nav.forEach(n=>io.observe(document.getElementById(n[0])));
+const dlg=document.getElementById("dlg");
+document.addEventListener("click",e=>{const b=e.target.closest("button.cell[data-set]");if(!b)return;
+ const d=document.getElementById("dcell");d.style.cssText=b.style.cssText;d.setAttribute("aria-label",b.getAttribute("aria-label"));d.setAttribute("role","img");
+ dlg.showModal?dlg.showModal():dlg.setAttribute("open","")});
+document.getElementById("dclose").onclick=()=>dlg.close?dlg.close():dlg.removeAttribute("open");
+</script>
+</body>
+</html>
